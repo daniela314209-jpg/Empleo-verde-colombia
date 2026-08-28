@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Indicadores — Empleo Verde Colombia 2026</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body data-pagina="kpis">
+  <header class="nav-header">
+    <div class="nav-inner">
+      <span class="nav-marca">Empleo Verde <span>Colombia</span></span>
+      <button type="button" class="nav-toggle" aria-expanded="false" aria-label="Abrir menú">☰</button>
+      <nav class="nav-links">
+        <a class="nav-link" data-pagina="inicio" href="index.html">Inicio</a>
+        <a class="nav-link" data-pagina="kpis" href="kpis.html">KPIs</a>
+        <a class="nav-link" data-pagina="conclusiones" href="conclusiones.html">Conclusiones</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="pagina-header">
+    <div class="contenedor">
+      <div class="intro-bloque">
+        <p class="eyebrow">Indicadores empleo verde</p>
+        <h1 class="titulo-subrayado">Los 10 indicadores del estudio</h1>
+        <p>Haga clic en cualquier categoría o segmento de una gráfica para ver las vacantes que la componen.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="contenedor kpis-grid" id="kpis-grid">
+
+      <!-- KPI 1 -->
+      <article class="kpi-card kpi-hero" id="card-kpi1">
+        <span class="kpi-tag">KPI 1</span>
+        <h3>Incidencia de empleo verde</h3>
+        <p class="kpi-desc">Proporción de vacantes cuya función central cumple algún criterio del pilar ambiental de la OIT, sobre el total de la muestra.</p>
+        <div class="kpi-hero-cuerpo">
+          <div class="kpi-hero-valor" data-calculo id="kpi1-valor">—</div>
+          <div class="kpi-hero-sub" data-calculo id="kpi1-sub">—</div>
+          <button type="button" class="kpi-btn" id="btn-kpi1">Ver vacantes verdes</button>
+        </div>
+        <div class="kpi-resultado" id="resultado-kpi1">
+          <span class="kpi-resultado-tag" data-calculo id="tag-kpi1">RESULTADO</span>
+          El 1,67% de las 3.353 vacantes analizadas corresponde a empleo verde (56 registros). La cifra es baja porque el criterio de clasificación exige que la función ambiental sea el propósito central del cargo, no un componente incidental — un filtro estricto que evita sobreestimar la transición verde.
+        </div>
+      </article>
+
+      <!-- KPI 2 -->
+      <article class="kpi-card" id="card-kpi2">
+        <span class="kpi-tag">KPI 2</span>
+        <h3>Brecha salarial verde</h3>
+        <p class="kpi-desc">Diferencia relativa entre el salario promedio verde y el tradicional. Excluye siempre los registros con salario confidencial.</p>
+        <div class="kpi-chart" id="chart-kpi2"></div>
+        <div class="kpi-resultado" id="resultado-kpi2">
+          <span class="kpi-resultado-tag" data-calculo id="tag-kpi2">RESULTADO</span>
+          Las vacantes verdes pagan en promedio $2,56M frente a $3,35M de las tradicionales, una brecha de −23,6%. La diferencia no refleja que el empleo verde pague menos por naturaleza, sino que la mayoría de las vacantes verdes son perfiles operativos (obra/labor, educación básica) y no profesionales especializados en sostenibilidad.
+        </div>
+      </article>
+
+      <!-- KPI 3 -->
+      <article class="kpi-card" id="card-kpi3">
+        <span class="kpi-tag">KPI 3</span>
+        <h3>Nivel educativo</h3>
+        <p class="kpi-desc">Porcentaje de vacantes verdes por nivel educativo requerido. Evalúa la accesibilidad e inclusividad del empleo verde.</p>
+        <div class="kpi-chart" id="chart-kpi3"></div>
+        <div class="kpi-resultado">
+          <span class="kpi-resultado-tag">RESULTADO</span>
+          El 39,29% de las vacantes verdes exige formación profesional y el 35,71% solo educación básica, con apenas 7,14% en posgrado. La demanda de empleo verde se concentra en dos polos — operarios técnicos y profesionales especializados — más que en un perfil único de alta cualificación.
+        </div>
+      </article>
+
+      <!-- KPI 4 -->
+      <article class="kpi-card" id="card-kpi4">
+        <span class="kpi-tag">KPI 4</span>
+        <h3>Tipo de contrato</h3>
+        <p class="kpi-desc">Proporción de vacantes verdes según modalidad contractual. Mide la calidad laboral conforme al concepto de trabajo decente de la OIT.</p>
+        <div class="kpi-chart" id="chart-kpi4"></div>
+        <div class="kpi-resultado">
+          <span class="kpi-resultado-tag">RESULTADO</span>
+          El 53,57% de las vacantes verdes se contrata por obra o labor y solo el 21,43% bajo modalidad indefinida. Según el criterio de trabajo decente de la OIT, esto indica una vinculación laboral menos estable que la deseable en buena parte del empleo verde identificado.
+        </div>
+      </article>
+
+      <!-- KPI 5 -->
+      <article class="kpi-card" id="card-kpi5">
+        <span class="kpi-tag">KPI 5</span>
+        <h3>Sector económico</h3>
+        <p class="kpi-desc">En qué sectores se concentra la oferta verde, sobre el total de vacantes verdes.</p>
+        <div class="kpi-chart" id="chart-kpi5"></div>
+        <div class="kpi-resultado">
+          <span class="kpi-resultado-tag">RESULTADO</span>
+          Gestión de agua y saneamiento (26,79%), electricidad/gas (23,21%) y manufactura (19,64%) concentran más de dos tercios del empleo verde. El sector con mayor peso no es energías renovables, sino la gestión de un recurso crítico para el país: el agua.
+        </div>
+      </article>
+
+      <!-- KPI 6 -->
+      <article class="kpi-card" id="card-kpi6">
+        <span class="kpi-tag">KPI 6</span>
+        <h3>Intensidad de habilidades verdes</h3>
+        <p class="kpi-desc">Número promedio de palabras clave ambientales por vacante verde, y las diez categorías con mayor oferta.</p>
+        <div class="kpi-chart" id="chart-kpi6"></div>
+        <div class="kpi-resultado">
+          <span class="kpi-resultado-tag">RESULTADO</span>
+          Las vacantes verdes mencionan en promedio 7,75 palabras clave ambientales, con cobertura del 100% de la muestra. Esto sugiere que los empleadores describen la función ambiental del cargo con un nivel de detalle técnico real, no como una mención genérica de sostenibilidad.
+        </div>
+      </article>
+
+      <!-- KPI 7 -->
+      <article class="kpi-card" id="card-kpi7">
+        <span class="kpi-tag">KPI 7</span>
+        <h3>Etiqueta ambiental</h3>
+        <p class="kpi-desc">Porcentaje de vacantes verdes según el tipo de contribución ambiental que realizan.</p>
+        <div class="kpi-chart" id="chart-kpi7"></div>
+        <div class="kpi-resultado">
+          <span class="kpi-resultado-tag">RESULTADO</span>
+          Circularidad (41,07%) y adaptación (39,29%) superan ampliamente a mitigación (19,64%). El mercado demanda más perfiles para gestionar residuos, agua y riesgo climático ya presentes, que perfiles enfocados en prevenir emisiones futuras.
+        </div>
+      </article>
+
+      <!-- KPI 9 -->
+      <article class="kpi-card" id="card-kpi9">
+        <span class="kpi-tag">KPI 9</span>
+        <h3>Modalidad de trabajo</h3>
+        <p class="kpi-desc">Porcentaje de vacantes verdes según su modalidad: híbrida, presencial o remota.</p>
+        <div class="kpi-chart" id="chart-kpi9"></div>
+        <div class="kpi-resultado">
+          <span class="kpi-resultado-tag">RESULTADO</span>
+          El 85,71% de las vacantes verdes es híbrida y solo el 1,79% es remota. La naturaleza operativa de buena parte de los cargos — trabajo de campo o de planta — limita la adopción del trabajo remoto puro, aun cuando incluyan funciones administrativas.
+        </div>
+      </article>
+
+      <!-- KPI 10 -->
+      <article class="kpi-card" id="card-kpi10">
+        <span class="kpi-tag">KPI 10</span>
+        <h3>Confianza de clasificación</h3>
+        <p class="kpi-desc">Distribución de las vacantes verdes según la certeza de su clasificación: verde ≥ 0,85 · amarillo 0,50–0,84 · rojo &lt; 0,50.</p>
+        <div class="kpi-chart" id="chart-kpi10"></div>
+        <div class="kpi-resultado">
+          <span class="kpi-resultado-tag">RESULTADO</span>
+          El 91,07% de las vacantes verdes tiene una confianza de clasificación alta (≥0,85) y ninguna cae en banda roja. Esto refleja que la revisión manual filtró los casos dudosos antes de la consolidación final, no que el clasificador automático sea infalible por sí solo.
+        </div>
+      </article>
+
+      <!-- KPI 8 (mapa) -->
+      <article class="kpi-card kpi-mapa" id="card-kpi8">
+        <span class="kpi-tag">KPI 8</span>
+        <h3>Concentración geográfica</h3>
+        <p class="kpi-desc">Distribución territorial de las vacantes verdes. Porcentaje sobre los 56 empleos verdes. Haga clic en una región para ver el detalle por ciudad.</p>
+        <div class="kpi-chart" id="chart-kpi8"></div>
+        <div class="kpi-resultado">
+          <span class="kpi-resultado-tag">RESULTADO</span>
+          Cundinamarca concentra el 60,71% del empleo verde y, junto con Bolívar/Atlántico, llega al 75%. La ubicación pesa más que el sector económico como factor que explica dónde se demanda empleo verde en Colombia — el fenómeno es prácticamente bogotano.
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="contenedor">
+      <span class="footer-marca">Empleo Verde Colombia · 2026</span>
+      <a class="footer-cta" href="conclusiones.html">Ver conclusiones</a>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/taxonomy.js"></script>
+  <script src="js/calc.js"></script>
+  <script src="js/drilldown.js"></script>
+  <script src="js/charts.js"></script>
+  <script src="js/nav.js"></script>
+  <script src="js/kpis-page.js"></script>
+</body>
+</html>

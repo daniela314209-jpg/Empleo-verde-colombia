@@ -441,6 +441,7 @@ section.bloque.oscuro p { color: var(--text-on-dark-muted); }
   align-items: center;
   justify-content: center;
   gap: var(--sp-3);
+  overflow-y: auto;
 }
 .kpi-card.kpi-hero .kpi-hero-valor { font-family: var(--font-display); font-size: 50px; font-weight: 700; color: var(--text-heading); line-height: 1; }
 .kpi-card.kpi-hero .kpi-hero-sub { color: var(--text-muted); font-size: var(--fs-body-sm); text-align: center; }
@@ -461,7 +462,10 @@ section.bloque.oscuro p { color: var(--text-on-dark-muted); }
   flex: 1;
   display: flex;
   flex-direction: column;
-  justify-content: center;
+  /* flex-start, no center: si el contenido no cabe, el desborde queda
+     siempre abajo (alcanzable con scroll), nunca arriba (bug real: las
+     primeras filas de KPI 4/5 quedaban inalcanzables en celular). */
+  justify-content: flex-start;
   gap: var(--sp-3);
   overflow-y: auto;
 }
@@ -514,7 +518,7 @@ section.bloque.oscuro p { color: var(--text-on-dark-muted); }
 }
 
 /* ---------- Componentes de gráfica ---------- */
-.chart-bars-h { display: flex; flex-direction: column; justify-content: center; gap: var(--sp-2); flex: 1; min-height: 0; }
+.chart-bars-h { display: flex; flex-direction: column; justify-content: flex-start; gap: var(--sp-2); flex: 1; min-height: 0; overflow-y: auto; }
 .bar-h-row {
   display: grid;
   grid-template-columns: 40% 1fr auto;
@@ -578,7 +582,7 @@ section.bloque.oscuro p { color: var(--text-on-dark-muted); }
 .leyenda-item:hover { background: var(--surface-brand-soft); }
 .leyenda-punto { width: 10px; height: 10px; border-radius: 50%; display: inline-block; flex: none; }
 
-.chart-semaforo { display: flex; flex-direction: column; gap: var(--sp-3); flex: 1; justify-content: center; }
+.chart-semaforo { display: flex; flex-direction: column; gap: var(--sp-3); flex: 1; min-height: 0; justify-content: flex-start; overflow-y: auto; }
 .semaforo-card {
   display: flex; align-items: center; gap: var(--sp-3);
   padding: var(--sp-3) var(--sp-4);
@@ -754,6 +758,10 @@ body.dd-bloqueado { overflow: hidden; }
 @media (max-width: 960px) {
   .kpis-grid { grid-template-columns: repeat(2, 1fr); }
   .kpi-card.kpi-mapa { grid-column: span 2; }
+  /* En tablet/celular la cuadrícula pasa a 1-2 columnas: dejar la altura
+     fija de escritorio aquí solo aumenta el riesgo de que el contenido no
+     quepa. Con altura automática, cada tarjeta crece lo que necesite. */
+  .kpi-card:not(.kpi-mapa) { height: auto; min-height: 420px; }
   .etiquetas-grid { grid-template-columns: 1fr; }
   .grid-2 { grid-template-columns: 1fr; }
   .stats-grid { grid-template-columns: repeat(2, 1fr); }
